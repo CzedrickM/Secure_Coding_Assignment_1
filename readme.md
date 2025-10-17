@@ -1,1 +1,1 @@
-Finding Vulnerabilities in a code.
+Finding vulnerabilities in the provided code.
